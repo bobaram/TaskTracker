@@ -1,0 +1,26 @@
+{
+  "name": "task-tracker-ui",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "lint": "eslint --ext .js,.vue src"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.9",
+    "axios": "^1.6.0",
+    "quasar": "^2.14.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.9.0",
+    "@vitejs/plugin-vue": "^4.0.0",
+    "eslint": "^8.0.0",
+    "eslint-plugin-vue": "^9.0.0",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": "^18 || ^20"
+  }
+}
