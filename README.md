@@ -90,4 +90,4 @@ Task status values: `Todo`, `InProgress`, `Done`
 
 ## Time spent
 
-roughly 3.5 hours total
+roughly 5.5 hours total
