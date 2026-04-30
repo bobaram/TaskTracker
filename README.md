@@ -50,7 +50,17 @@ npm install
 quasar dev
 ```
 
-Runs on `http://localhost:9000`.
+Runs on `http://localhost:9000`. Start the backend first so the API proxy works.
+
+---
+
+## What you can do
+
+- View all tasks
+- Add a new task
+- Edit a task
+- Change task status directly from the card — click the status badge
+- Delete a task
 
 ---
 
@@ -74,6 +84,7 @@ Task status values: `Todo`, `InProgress`, `Done`
 - `description` and `dueDate` are optional
 - Status is stored as a string in the DB
 - Hard deletes only
+- Status table not used — statuses are fixed at the domain level so an enum made more sense
 
 ---
 
