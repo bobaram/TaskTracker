@@ -1,0 +1,31 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+
+# ASP.NET
+appsettings.Development.json
+
+# EF Core
+*.mdf
+*.ldf
+
+# Node / Quasar
+node_modules/
+dist/
+.quasar/
+.DS_Store
+*.local
+
+# Logs
+*.log
+logs/
+
+# Env
+.env
+.env.*
